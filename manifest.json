@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "Chisa Block",
+  "version": "1.0.0",
+  "description": "A tiny site blocker with a pixel-art Chisa from Wuthering Waves blocked page.",
+  "minimum_chrome_version": "101",
+  "permissions": ["storage", "declarativeNetRequest", "activeTab"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "Chisa Block",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "assets/icon-16.png",
+      "32": "assets/icon-32.png",
+      "48": "assets/icon-48.png",
+      "128": "assets/icon-128.png"
+    }
+  },
+  "icons": {
+    "16": "assets/icon-16.png",
+    "32": "assets/icon-32.png",
+    "48": "assets/icon-48.png",
+    "128": "assets/icon-128.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["blocked.html"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Blocked — Chisa Block</title>
+    <link rel="stylesheet" href="blocked.css" />
+  </head>
+  <body>
+    <div class="stars" aria-hidden="true">
+      <span class="px-star star-a"></span>
+      <span class="px-star star-b"></span>
+      <span class="px-star star-c"></span>
+      <span class="px-star star-d"></span>
+    </div>
+
+    <main class="shell">
+      <section class="art-wrap" aria-label="Chisa from Wuthering Waves">
+        <div class="art-card">
+          <img
+            class="chisa-art"
+            src="assets/image.png"
+            width="1254"
+            height="1254"
+            alt="Pixel art of Chisa from Wuthering Waves"
+            draggable="false"
+          />
+        </div>
+        <div class="bubble" aria-hidden="true">hmph!</div>
+      </section>
+
+      <section class="copy" aria-labelledby="title">
+        <p class="kicker"><span class="kicker-pixel" aria-hidden="true"></span> Site blocked</p>
+        <h1 id="title"><span class="accent">Not today.</span></h1>
+        <p class="lede">You blocked <strong id="siteName">this site</strong>.</p>
+        <p class="sub">Now go do what you were supposed to be doing.</p>
+
+        <div class="actions">
+          <button class="btn btn-primary" id="backBtn" type="button">
+            <span class="arrow" aria-hidden="true">←</span> Go back
+          </button>
+          <button class="btn btn-ghost" id="closeBtn" type="button">Close tab</button>
+        </div>
+
+        <p class="hint">Manage your block list in the <strong>Chisa Block</strong> toolbar popup.</p>
+      </section>
+    </main>
+
+    <footer class="footer">Chisa Block <span aria-hidden="true">·</span> fan-made site blocker</footer>
+
+    <script type="module" src="blocked.js"></script>
+  </body>
+</html>

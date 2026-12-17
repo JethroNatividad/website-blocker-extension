@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Chisa Block</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="popup">
+      <header class="hero">
+        <img class="avatar" src="assets/chisa-avatar.png" width="64" height="64" alt="Chisa" />
+        <div class="hero-text">
+          <h1>Chisa Block</h1>
+          <p>Block sites in one click.</p>
+        </div>
+        <span class="hero-spark" aria-hidden="true"></span>
+      </header>
+
+      <section class="panel current-panel" aria-labelledby="currentLabel">
+        <div class="section-label" id="currentLabel">Current site</div>
+        <div class="current-row">
+          <div class="site-id">
+            <span class="site-dot" id="currentDot" aria-hidden="true"></span>
+            <span class="current-domain" id="currentDomain">Checking…</span>
+          </div>
+          <span class="status-pill" id="currentStatus" hidden>Blocked</span>
+        </div>
+        <button class="btn btn-primary" id="currentBtn" type="button" disabled>Checking…</button>
+        <p class="hint" id="currentHint" hidden></p>
+      </section>
+
+      <section class="panel list-panel" aria-labelledby="listLabel">
+        <div class="list-head">
+          <h2 class="section-label" id="listLabel">Blocked sites</h2>
+          <span class="count-chip" id="listCount" aria-label="0 blocked sites">0</span>
+        </div>
+        <ul class="site-list" id="siteList" hidden></ul>
+        <div class="empty" id="emptyState">
+          <img src="assets/chisa-avatar.png" width="48" height="48" alt="" />
+          <p>Nothing blocked yet.<br />Add a site below.</p>
+        </div>
+      </section>
+
+      <form class="add-form" id="addForm" novalidate autocomplete="off">
+        <label class="sr-only" for="addInput">Block a site by domain</label>
+        <input
+          id="addInput"
+          name="domain"
+          type="text"
+          inputmode="url"
+          placeholder="Add a site — e.g. reddit.com"
+          maxlength="300"
+          spellcheck="false"
+          autocapitalize="none"
+          autocomplete="off"
+        />
+        <button class="btn btn-add" id="addBtn" type="submit">Block</button>
+      </form>
+      <p class="form-msg" id="formMsg" role="status" aria-live="polite" hidden></p>
+    </main>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
