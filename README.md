@@ -1,17 +1,17 @@
-# Chisa Block
+# Website Blocker
 
-A tiny Manifest V3 site blocker for Brave/Chrome that replaces blocked websites with pixel-art Chisa from Wuthering Waves.
+A simple Manifest V3 website blocker extension for Brave/Chrome. Blocked sites open a pixel-art Chisa from Wuthering Waves page instead.
 
 ## Install in Brave
 
 1. Open `brave://extensions`
 2. Enable **Developer mode**
 3. Click **Load unpacked** and select this folder
-4. Pin **Chisa Block** from the extensions menu
+4. Pin **Website Blocker** from the extensions menu
 
 ## Use
 
-- Open a website, click the **Chisa Block** toolbar icon, then click **Block this site**
+- Open a website, click the **Website Blocker** toolbar icon, then click **Block this site**
 - Add sites manually by domain or URL (for example `reddit.com` or `https://www.youtube.com/`)
 - Remove sites with **Unblock this site** or the **×** next to a site in the list
 - Blocking a domain also covers its subdomains

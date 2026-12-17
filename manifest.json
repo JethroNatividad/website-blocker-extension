@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "Chisa Block",
+  "name": "Website Blocker",
   "version": "1.0.0",
-  "description": "A tiny site blocker with a pixel-art Chisa from Wuthering Waves blocked page.",
+  "description": "A tiny website blocker extension with a pixel-art Chisa from Wuthering Waves blocked page.",
   "minimum_chrome_version": "101",
   "permissions": ["storage", "declarativeNetRequest", "activeTab"],
   "host_permissions": ["<all_urls>"],
@@ -11,7 +11,7 @@
     "type": "module"
   },
   "action": {
-    "default_title": "Chisa Block",
+    "default_title": "Website Blocker",
     "default_popup": "popup.html",
     "default_icon": {
       "16": "assets/icon-16.png",

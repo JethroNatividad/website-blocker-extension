@@ -7,10 +7,10 @@ const siteName = document.getElementById('siteName');
 
 if (site) {
   siteName.textContent = site;
-  document.title = `Blocked: ${site} — Chisa Block`;
+  document.title = `Blocked: ${site} — Website Blocker`;
 } else {
   siteName.textContent = 'this site';
-  document.title = 'Blocked — Chisa Block';
+  document.title = 'Blocked — Website Blocker';
 }
 
 async function closeTab() {

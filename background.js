@@ -116,11 +116,11 @@ chrome.runtime.onMessage.addListener((message, _sender, sendResponse) => {
 });
 
 chrome.runtime.onInstalled.addListener(() => {
-  syncFromStorage({ force: true }).catch((error) => console.error('[Chisa Block] install sync failed', error));
+  syncFromStorage({ force: true }).catch((error) => console.error('[Website Blocker] install sync failed', error));
 });
 
 chrome.runtime.onStartup.addListener(() => {
-  syncFromStorage({ force: true }).catch((error) => console.error('[Chisa Block] startup sync failed', error));
+  syncFromStorage({ force: true }).catch((error) => console.error('[Website Blocker] startup sync failed', error));
 });
 
 // Keeps rules correct if the block list is ever changed outside the popup.
@@ -130,8 +130,8 @@ chrome.storage.onChanged.addListener((changes, areaName) => {
   enqueue(async () => {
     if (JSON.stringify(sites) === lastApplied) return;
     await applyRules(sites);
-  }).catch((error) => console.error('[Chisa Block] storage sync failed', error));
+  }).catch((error) => console.error('[Website Blocker] storage sync failed', error));
 });
 
 // Reconcile whenever the worker wakes up (cheap no-op when already in sync).
-syncFromStorage().catch((error) => console.error('[Chisa Block] initial sync failed', error));
+syncFromStorage().catch((error) => console.error('[Website Blocker] initial sync failed', error));
