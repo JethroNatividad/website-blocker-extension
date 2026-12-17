@@ -24,3 +24,4 @@ A tiny Manifest V3 site blocker for Brave/Chrome that replaces blocked websites 
 - Host access to all sites — needed so the redirect rules work everywhere and the blocked page can be shown
 
 Chisa art: user-provided `assets/image.png`. Pixelify Sans font is bundled under the SIL Open Font License (`assets/fonts/OFL.txt`).
+# website-blocker-extension
